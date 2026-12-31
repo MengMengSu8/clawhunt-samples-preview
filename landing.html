@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>栖木手作 · 周末手作课程</title>
+<meta name="description" content="栖木手作周末课程：陶艺、木作、皮具，2小时做出一件成品带回家。">
+<style>
+:root{--brand:#C05621;--ink:#2D2018;--paper:#FAF6F0;--sage:#7A8B6F;--card:#fff;--line:#E8DDD0}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(250,246,240,.95);border-bottom:1px solid var(--line);z-index:5}
+.nav{display:flex;align-items:center;gap:28px;height:64px}.logo{font-weight:800;font-size:20px;display:flex;gap:8px;align-items:center}
+.nav nav{display:flex;gap:22px;margin-left:auto}.btn{display:inline-block;background:var(--brand);color:#fff;padding:10px 22px;border-radius:999px;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;padding:64px 0 48px;align-items:center}
+h1{font-size:40px;line-height:1.25;margin:0 0 16px}h2{font-size:28px;margin:0 0 24px}
+.sub{font-size:18px;color:#5b4a3a}.stats{display:flex;gap:36px;margin-top:28px}.stats b{font-size:24px;color:var(--brand);display:block}
+.art{background:linear-gradient(150deg,#E9C9A8,#C05621);border-radius:24px;min-height:340px;display:grid;place-items:center;color:#fff}
+section{padding:48px 0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card .price{font-size:24px;font-weight:800;color:var(--brand)} .tag{display:inline-block;background:#F3E4D3;color:var(--brand);border-radius:999px;padding:2px 12px;font-size:14px}
+.works{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.work{height:130px;border-radius:14px;display:grid;place-items:end start;padding:12px;color:#fff;font-weight:700}
+.plan.hot{border:2px solid var(--brand);position:relative}.plan ul{padding-left:20px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-weight:700;margin-bottom:6px}input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:16px}
+.err{color:#B3261E;font-size:14px;min-height:20px}.ok{grid-column:1/-1;background:#EEF3EA;border-radius:12px;padding:16px;display:none}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#7a6a5a}
+.mobile-cta{display:none}
+@media(max-width:768px){
+ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+ .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;gap:12px;align-items:center;justify-content:space-between;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(250,246,240,.97);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(45,32,24,.08)}
+ .mobile-cta .price-note{font-size:14px;line-height:1.35}.mobile-cta .price-note b{color:var(--brand);font-size:18px}
+ .mobile-cta .btn{flex:0 0 auto}
+ body.kb-open .mobile-cta{transform:translateY(110%);pointer-events:none}
+ .mobile-cta{transition:transform .2s ease}
+}
+@media(max-width:768px){.hero,.grid3,form{grid-template-columns:1fr}.works{grid-template-columns:repeat(2,1fr)}.nav nav{display:none}h1{font-size:32px}}
+</style></head><body>
+<header><div class="wrap nav"><a class="logo" href="#"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#C05621" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="#C05621"/></svg>栖木手作</a>
+<nav aria-label="主导航"><a href="#courses">课程</a><a href="#works">作品</a><a href="#pricing">价格</a><a href="#faq">常见问题</a></nav>
+<a class="btn" href="#book">预约试听</a></div></header>
+<main class="wrap">
+<div class="hero"><div><span class="tag">周末课程 · 小班教学</span>
+<h1>周末 2 小时，做出一件成品带回家</h1>
+<p class="sub">陶艺、木作、皮具三类课程，零基础可学。材料工具全包，老师全程陪练，做完直接带走。</p>
+<p><a class="btn" href="#book">预约免费试听</a> <a class="btn ghost" href="#courses">看看课程</a></p>
+<div class="stats"><div><b>2 小时</b>单次时长</div><div><b>6 人</b>每班上限</div><div><b>3 类</b>手作课程</div></div></div>
+<div class="art" role="img" aria-label="陶艺拉坯抽象图形"><svg width="220" height="220" viewBox="0 0 200 200"><ellipse cx="100" cy="160" rx="70" ry="14" fill="rgba(255,255,255,.35)"/><path d="M55 160 C50 105 70 80 100 80 C130 80 150 105 145 160 Z" fill="#FAF6F0"/><ellipse cx="100" cy="80" rx="34" ry="9" fill="#E9C9A8"/></svg></div></div>
+
+<section id="courses"><h2>三类课程，挑一件想做的</h2><div class="grid3">
+<article class="card"><span class="tag">陶艺</span><h3>拉坯入门 · 做一只杯子</h3><p>时长 2 小时 · 每班 6 人 · 适合零基础</p><p class="price">¥198 <small>/ 次</small></p></article>
+<article class="card"><span class="tag">木作</span><h3>榫卯小凳 · 亲手拼装</h3><p>时长 2.5 小时 · 每班 6 人 · 适合喜欢动手</p><p class="price">¥258 <small>/ 次</small></p></article>
+<article class="card"><span class="tag">皮具</span><h3>植鞣卡包 · 缝线打磨</h3><p>时长 2 小时 · 每班 8 人 · 适合送礼</p><p class="price">¥228 <small>/ 次</small></p></article>
+</div></section>
+
+<section id="works"><h2>学员作品</h2><div class="works">
+<div class="work" style="background:#C05621">陶杯</div><div class="work" style="background:#7A8B6F">木凳</div>
+<div class="work" style="background:#8A5A33">卡包</div><div class="work" style="background:#A9714B">花瓶</div></div>
+<p>「第一次拉坯就做出了能用的杯子，老师改得很耐心。」——示例评价 · 学员小林</p>
+<p>「卡包缝线比想象中难，但成品送人很有面子。」——示例评价 · 学员阿哲</p></section>
+
+<section id="pricing"><h2>价格套餐</h2><div class="grid3">
+<article class="card plan"><h3>单次体验</h3><p class="price">¥198 起</p><ul><li>任选一类课程</li><li>材料工具全包</li><li>成品带走</li></ul></article>
+<article class="card plan hot"><span class="tag">最受欢迎</span><h3>四次进阶</h3><p class="price">¥698</p><ul><li>四次课程任意组合</li><li>专属储物格</li><li>结业作品展位</li></ul></article>
+<article class="card plan"><h3>双人同行</h3><p class="price">¥358</p><ul><li>两人同上一节课</li><li>各做一件成品</li><li>合影留念</li></ul></article>
+</div></section>
+
+<section id="faq"><h2>常见问题</h2>
+<details><summary>零基础能跟上吗？</summary><p>可以。每班最多 6-8 人，老师会逐个指导关键步骤。</p></details>
+<details><summary>做坏了怎么办？</summary><p>陶艺可重拉一次，木作皮具提供备用材料，尽量保证带走成品。</p></details>
+<details><summary>需要自带工具吗？</summary><p>不用，材料与工具全部包含，穿耐脏衣服即可。</p></details>
+<details><summary>可以改期吗？</summary><p>开课前 24 小时可免费改期一次。</p></details></section>
+
+<section id="book"><h2>预约试听</h2>
+<form id="bookForm" novalidate>
+<div><label for="name">姓名</label><input id="name" name="name" autocomplete="name"><div class="err" id="e-name"></div></div>
+<div><label for="phone">手机号</label><input id="phone" name="phone" inputmode="tel" autocomplete="tel"><div class="err" id="e-phone"></div></div>
+<div><label for="course">课程</label><select id="course" name="course"><option value="">请选择课程</option><option>陶艺拉坯</option><option>木作小凳</option><option>皮具卡包</option></select><div class="err" id="e-course"></div></div>
+<div><label for="date">期望日期</label><input id="date" name="date" type="date"><div class="err" id="e-date"></div></div>
+<div class="ok" id="ok" role="status"></div>
+<div><button class="btn" type="submit">提交预约</button></div>
+</form></section>
+</main>
+<div class="mobile-cta" aria-label="移动端预约入口"><span class="price-note"><b>¥198 起</b><br>周末小班 · 材料全包</span><a class="btn" href="#book">预约试听</a></div>
+<footer><div class="wrap">栖木手作（虚构示例品牌）· 本页为原创模拟委托样包</div></footer>
+<script>
+document.getElementById('bookForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ var name=document.getElementById('name').value.trim(),
+     phone=document.getElementById('phone').value.trim(),
+     course=document.getElementById('course').value,
+     date=document.getElementById('date').value, ok=true;
+ function set(id,msg){document.getElementById(id).textContent=msg; if(msg)ok=false;}
+ set('e-name', name?'':'请填写姓名');
+ set('e-phone', /^1[3-9]\d{9}$/.test(phone)?'':'请填写 11 位手机号');
+ set('e-course', course?'':'请选择课程');
+ set('e-date', date?'':'请选择日期');
+ var box=document.getElementById('ok');
+ if(ok){box.style.display='block';box.textContent='预约已收到：'+name+'，'+course+'，'+date+'。我们会电话确认（示例流程，未真实提交）。';}
+ else{box.style.display='none';}
+});
+</script><script>
+// 键盘弹出时隐藏吸底 CTA，避免遮挡输入：表单控件 focus 时加 kb-open，blur 后移除
+(function(){var form=document.getElementById('bookForm');if(!form)return;
+form.addEventListener('focusin',function(e){if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))document.body.classList.add('kb-open');});
+form.addEventListener('focusout',function(){setTimeout(function(){if(!form.contains(document.activeElement))document.body.classList.remove('kb-open');},80);});
+})();
+</script></body></html>

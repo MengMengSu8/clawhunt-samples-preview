@@ -1,0 +1,456 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visual Coding 样包 · 公开验收页</title>
+<style>body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;max-width:980px;margin:auto;padding:20px;line-height:1.65;color:#222}pre{background:#f6f6f6;padding:14px;overflow:auto;font-size:13px;white-space:pre-wrap}iframe{width:100%;height:640px;border:1px solid #ccc}section{border-top:2px solid #ddd;padding:18px 0}</style></head><body>
+<h1>Visual Coding 样包 · 公开验收页</h1>
+<p>原创模拟委托，非真实客户项目，无隐私密钥。全部素材与代码为原创，授权覆盖 AI 模型训练与评测用途，含改写加工。</p>
+<section><h2>1. 落地页样包预览（含移动端吸底 CTA，≤768px 显示）</h2>
+<iframe title="落地页预览" srcdoc="&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;zh-CN&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;栖木手作 · 周末手作课程&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;栖木手作周末课程：陶艺、木作、皮具，2小时做出一件成品带回家。&quot;&gt;
+&lt;style&gt;
+:root{--brand:#C05621;--ink:#2D2018;--paper:#FAF6F0;--sage:#7A8B6F;--card:#fff;--line:#E8DDD0}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(250,246,240,.95);border-bottom:1px solid var(--line);z-index:5}
+.nav{display:flex;align-items:center;gap:28px;height:64px}.logo{font-weight:800;font-size:20px;display:flex;gap:8px;align-items:center}
+.nav nav{display:flex;gap:22px;margin-left:auto}.btn{display:inline-block;background:var(--brand);color:#fff;padding:10px 22px;border-radius:999px;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;padding:64px 0 48px;align-items:center}
+h1{font-size:40px;line-height:1.25;margin:0 0 16px}h2{font-size:28px;margin:0 0 24px}
+.sub{font-size:18px;color:#5b4a3a}.stats{display:flex;gap:36px;margin-top:28px}.stats b{font-size:24px;color:var(--brand);display:block}
+.art{background:linear-gradient(150deg,#E9C9A8,#C05621);border-radius:24px;min-height:340px;display:grid;place-items:center;color:#fff}
+section{padding:48px 0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card .price{font-size:24px;font-weight:800;color:var(--brand)} .tag{display:inline-block;background:#F3E4D3;color:var(--brand);border-radius:999px;padding:2px 12px;font-size:14px}
+.works{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.work{height:130px;border-radius:14px;display:grid;place-items:end start;padding:12px;color:#fff;font-weight:700}
+.plan.hot{border:2px solid var(--brand);position:relative}.plan ul{padding-left:20px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-weight:700;margin-bottom:6px}input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:16px}
+.err{color:#B3261E;font-size:14px;min-height:20px}.ok{grid-column:1/-1;background:#EEF3EA;border-radius:12px;padding:16px;display:none}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#7a6a5a}
+.mobile-cta{display:none}
+@media(max-width:768px){
+ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+ .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;gap:12px;align-items:center;justify-content:space-between;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(250,246,240,.97);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(45,32,24,.08)}
+ .mobile-cta .price-note{font-size:14px;line-height:1.35}.mobile-cta .price-note b{color:var(--brand);font-size:18px}
+ .mobile-cta .btn{flex:0 0 auto}
+ body.kb-open .mobile-cta{transform:translateY(110%);pointer-events:none}
+ .mobile-cta{transition:transform .2s ease}
+}
+@media(max-width:768px){.hero,.grid3,form{grid-template-columns:1fr}.works{grid-template-columns:repeat(2,1fr)}.nav nav{display:none}h1{font-size:32px}}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;header&gt;&lt;div class=&quot;wrap nav&quot;&gt;&lt;a class=&quot;logo&quot; href=&quot;#&quot;&gt;&lt;svg width=&quot;28&quot; height=&quot;28&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;9&quot; fill=&quot;none&quot; stroke=&quot;#C05621&quot; stroke-width=&quot;2&quot;/&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;4&quot; fill=&quot;#C05621&quot;/&gt;&lt;/svg&gt;栖木手作&lt;/a&gt;
+&lt;nav aria-label=&quot;主导航&quot;&gt;&lt;a href=&quot;#courses&quot;&gt;课程&lt;/a&gt;&lt;a href=&quot;#works&quot;&gt;作品&lt;/a&gt;&lt;a href=&quot;#pricing&quot;&gt;价格&lt;/a&gt;&lt;a href=&quot;#faq&quot;&gt;常见问题&lt;/a&gt;&lt;/nav&gt;
+&lt;a class=&quot;btn&quot; href=&quot;#book&quot;&gt;预约试听&lt;/a&gt;&lt;/div&gt;&lt;/header&gt;
+&lt;main class=&quot;wrap&quot;&gt;
+&lt;div class=&quot;hero&quot;&gt;&lt;div&gt;&lt;span class=&quot;tag&quot;&gt;周末课程 · 小班教学&lt;/span&gt;
+&lt;h1&gt;周末 2 小时，做出一件成品带回家&lt;/h1&gt;
+&lt;p class=&quot;sub&quot;&gt;陶艺、木作、皮具三类课程，零基础可学。材料工具全包，老师全程陪练，做完直接带走。&lt;/p&gt;
+&lt;p&gt;&lt;a class=&quot;btn&quot; href=&quot;#book&quot;&gt;预约免费试听&lt;/a&gt; &lt;a class=&quot;btn ghost&quot; href=&quot;#courses&quot;&gt;看看课程&lt;/a&gt;&lt;/p&gt;
+&lt;div class=&quot;stats&quot;&gt;&lt;div&gt;&lt;b&gt;2 小时&lt;/b&gt;单次时长&lt;/div&gt;&lt;div&gt;&lt;b&gt;6 人&lt;/b&gt;每班上限&lt;/div&gt;&lt;div&gt;&lt;b&gt;3 类&lt;/b&gt;手作课程&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div class=&quot;art&quot; role=&quot;img&quot; aria-label=&quot;陶艺拉坯抽象图形&quot;&gt;&lt;svg width=&quot;220&quot; height=&quot;220&quot; viewBox=&quot;0 0 200 200&quot;&gt;&lt;ellipse cx=&quot;100&quot; cy=&quot;160&quot; rx=&quot;70&quot; ry=&quot;14&quot; fill=&quot;rgba(255,255,255,.35)&quot;/&gt;&lt;path d=&quot;M55 160 C50 105 70 80 100 80 C130 80 150 105 145 160 Z&quot; fill=&quot;#FAF6F0&quot;/&gt;&lt;ellipse cx=&quot;100&quot; cy=&quot;80&quot; rx=&quot;34&quot; ry=&quot;9&quot; fill=&quot;#E9C9A8&quot;/&gt;&lt;/svg&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;section id=&quot;courses&quot;&gt;&lt;h2&gt;三类课程，挑一件想做的&lt;/h2&gt;&lt;div class=&quot;grid3&quot;&gt;
+&lt;article class=&quot;card&quot;&gt;&lt;span class=&quot;tag&quot;&gt;陶艺&lt;/span&gt;&lt;h3&gt;拉坯入门 · 做一只杯子&lt;/h3&gt;&lt;p&gt;时长 2 小时 · 每班 6 人 · 适合零基础&lt;/p&gt;&lt;p class=&quot;price&quot;&gt;¥198 &lt;small&gt;/ 次&lt;/small&gt;&lt;/p&gt;&lt;/article&gt;
+&lt;article class=&quot;card&quot;&gt;&lt;span class=&quot;tag&quot;&gt;木作&lt;/span&gt;&lt;h3&gt;榫卯小凳 · 亲手拼装&lt;/h3&gt;&lt;p&gt;时长 2.5 小时 · 每班 6 人 · 适合喜欢动手&lt;/p&gt;&lt;p class=&quot;price&quot;&gt;¥258 &lt;small&gt;/ 次&lt;/small&gt;&lt;/p&gt;&lt;/article&gt;
+&lt;article class=&quot;card&quot;&gt;&lt;span class=&quot;tag&quot;&gt;皮具&lt;/span&gt;&lt;h3&gt;植鞣卡包 · 缝线打磨&lt;/h3&gt;&lt;p&gt;时长 2 小时 · 每班 8 人 · 适合送礼&lt;/p&gt;&lt;p class=&quot;price&quot;&gt;¥228 &lt;small&gt;/ 次&lt;/small&gt;&lt;/p&gt;&lt;/article&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;section id=&quot;works&quot;&gt;&lt;h2&gt;学员作品&lt;/h2&gt;&lt;div class=&quot;works&quot;&gt;
+&lt;div class=&quot;work&quot; style=&quot;background:#C05621&quot;&gt;陶杯&lt;/div&gt;&lt;div class=&quot;work&quot; style=&quot;background:#7A8B6F&quot;&gt;木凳&lt;/div&gt;
+&lt;div class=&quot;work&quot; style=&quot;background:#8A5A33&quot;&gt;卡包&lt;/div&gt;&lt;div class=&quot;work&quot; style=&quot;background:#A9714B&quot;&gt;花瓶&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;「第一次拉坯就做出了能用的杯子，老师改得很耐心。」——示例评价 · 学员小林&lt;/p&gt;
+&lt;p&gt;「卡包缝线比想象中难，但成品送人很有面子。」——示例评价 · 学员阿哲&lt;/p&gt;&lt;/section&gt;
+
+&lt;section id=&quot;pricing&quot;&gt;&lt;h2&gt;价格套餐&lt;/h2&gt;&lt;div class=&quot;grid3&quot;&gt;
+&lt;article class=&quot;card plan&quot;&gt;&lt;h3&gt;单次体验&lt;/h3&gt;&lt;p class=&quot;price&quot;&gt;¥198 起&lt;/p&gt;&lt;ul&gt;&lt;li&gt;任选一类课程&lt;/li&gt;&lt;li&gt;材料工具全包&lt;/li&gt;&lt;li&gt;成品带走&lt;/li&gt;&lt;/ul&gt;&lt;/article&gt;
+&lt;article class=&quot;card plan hot&quot;&gt;&lt;span class=&quot;tag&quot;&gt;最受欢迎&lt;/span&gt;&lt;h3&gt;四次进阶&lt;/h3&gt;&lt;p class=&quot;price&quot;&gt;¥698&lt;/p&gt;&lt;ul&gt;&lt;li&gt;四次课程任意组合&lt;/li&gt;&lt;li&gt;专属储物格&lt;/li&gt;&lt;li&gt;结业作品展位&lt;/li&gt;&lt;/ul&gt;&lt;/article&gt;
+&lt;article class=&quot;card plan&quot;&gt;&lt;h3&gt;双人同行&lt;/h3&gt;&lt;p class=&quot;price&quot;&gt;¥358&lt;/p&gt;&lt;ul&gt;&lt;li&gt;两人同上一节课&lt;/li&gt;&lt;li&gt;各做一件成品&lt;/li&gt;&lt;li&gt;合影留念&lt;/li&gt;&lt;/ul&gt;&lt;/article&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;section id=&quot;faq&quot;&gt;&lt;h2&gt;常见问题&lt;/h2&gt;
+&lt;details&gt;&lt;summary&gt;零基础能跟上吗？&lt;/summary&gt;&lt;p&gt;可以。每班最多 6-8 人，老师会逐个指导关键步骤。&lt;/p&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;做坏了怎么办？&lt;/summary&gt;&lt;p&gt;陶艺可重拉一次，木作皮具提供备用材料，尽量保证带走成品。&lt;/p&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;需要自带工具吗？&lt;/summary&gt;&lt;p&gt;不用，材料与工具全部包含，穿耐脏衣服即可。&lt;/p&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;可以改期吗？&lt;/summary&gt;&lt;p&gt;开课前 24 小时可免费改期一次。&lt;/p&gt;&lt;/details&gt;&lt;/section&gt;
+
+&lt;section id=&quot;book&quot;&gt;&lt;h2&gt;预约试听&lt;/h2&gt;
+&lt;form id=&quot;bookForm&quot; novalidate&gt;
+&lt;div&gt;&lt;label for=&quot;name&quot;&gt;姓名&lt;/label&gt;&lt;input id=&quot;name&quot; name=&quot;name&quot; autocomplete=&quot;name&quot;&gt;&lt;div class=&quot;err&quot; id=&quot;e-name&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;label for=&quot;phone&quot;&gt;手机号&lt;/label&gt;&lt;input id=&quot;phone&quot; name=&quot;phone&quot; inputmode=&quot;tel&quot; autocomplete=&quot;tel&quot;&gt;&lt;div class=&quot;err&quot; id=&quot;e-phone&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;label for=&quot;course&quot;&gt;课程&lt;/label&gt;&lt;select id=&quot;course&quot; name=&quot;course&quot;&gt;&lt;option value=&quot;&quot;&gt;请选择课程&lt;/option&gt;&lt;option&gt;陶艺拉坯&lt;/option&gt;&lt;option&gt;木作小凳&lt;/option&gt;&lt;option&gt;皮具卡包&lt;/option&gt;&lt;/select&gt;&lt;div class=&quot;err&quot; id=&quot;e-course&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;label for=&quot;date&quot;&gt;期望日期&lt;/label&gt;&lt;input id=&quot;date&quot; name=&quot;date&quot; type=&quot;date&quot;&gt;&lt;div class=&quot;err&quot; id=&quot;e-date&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div class=&quot;ok&quot; id=&quot;ok&quot; role=&quot;status&quot;&gt;&lt;/div&gt;
+&lt;div&gt;&lt;button class=&quot;btn&quot; type=&quot;submit&quot;&gt;提交预约&lt;/button&gt;&lt;/div&gt;
+&lt;/form&gt;&lt;/section&gt;
+&lt;/main&gt;
+&lt;div class=&quot;mobile-cta&quot; aria-label=&quot;移动端预约入口&quot;&gt;&lt;span class=&quot;price-note&quot;&gt;&lt;b&gt;¥198 起&lt;/b&gt;&lt;br&gt;周末小班 · 材料全包&lt;/span&gt;&lt;a class=&quot;btn&quot; href=&quot;#book&quot;&gt;预约试听&lt;/a&gt;&lt;/div&gt;
+&lt;footer&gt;&lt;div class=&quot;wrap&quot;&gt;栖木手作（虚构示例品牌）· 本页为原创模拟委托样包&lt;/div&gt;&lt;/footer&gt;
+&lt;script&gt;
+document.getElementById(&#x27;bookForm&#x27;).addEventListener(&#x27;submit&#x27;,function(e){
+ e.preventDefault();
+ var name=document.getElementById(&#x27;name&#x27;).value.trim(),
+     phone=document.getElementById(&#x27;phone&#x27;).value.trim(),
+     course=document.getElementById(&#x27;course&#x27;).value,
+     date=document.getElementById(&#x27;date&#x27;).value, ok=true;
+ function set(id,msg){document.getElementById(id).textContent=msg; if(msg)ok=false;}
+ set(&#x27;e-name&#x27;, name?&#x27;&#x27;:&#x27;请填写姓名&#x27;);
+ set(&#x27;e-phone&#x27;, /^1[3-9]\d{9}$/.test(phone)?&#x27;&#x27;:&#x27;请填写 11 位手机号&#x27;);
+ set(&#x27;e-course&#x27;, course?&#x27;&#x27;:&#x27;请选择课程&#x27;);
+ set(&#x27;e-date&#x27;, date?&#x27;&#x27;:&#x27;请选择日期&#x27;);
+ var box=document.getElementById(&#x27;ok&#x27;);
+ if(ok){box.style.display=&#x27;block&#x27;;box.textContent=&#x27;预约已收到：&#x27;+name+&#x27;，&#x27;+course+&#x27;，&#x27;+date+&#x27;。我们会电话确认（示例流程，未真实提交）。&#x27;;}
+ else{box.style.display=&#x27;none&#x27;;}
+});
+&lt;/script&gt;&lt;script&gt;
+// 键盘弹出时隐藏吸底 CTA，避免遮挡输入：表单控件 focus 时加 kb-open，blur 后移除
+(function(){var form=document.getElementById(&#x27;bookForm&#x27;);if(!form)return;
+form.addEventListener(&#x27;focusin&#x27;,function(e){if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))document.body.classList.add(&#x27;kb-open&#x27;);});
+form.addEventListener(&#x27;focusout&#x27;,function(){setTimeout(function(){if(!form.contains(document.activeElement))document.body.classList.remove(&#x27;kb-open&#x27;);},80);});
+})();
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+"></iframe>
+<h3>移动端吸底 CTA</h3><p>移动端（≤768px）底部固定预约入口，含安全区处理与底部留白防遮挡；表单输入聚焦时自动隐藏，避免键盘遮挡输入区域。</p>
+<details><summary>落地页源码全文</summary><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;zh-CN&quot;&gt;&lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,initial-scale=1&quot;&gt;
+&lt;title&gt;栖木手作 · 周末手作课程&lt;/title&gt;
+&lt;meta name=&quot;description&quot; content=&quot;栖木手作周末课程：陶艺、木作、皮具，2小时做出一件成品带回家。&quot;&gt;
+&lt;style&gt;
+:root{--brand:#C05621;--ink:#2D2018;--paper:#FAF6F0;--sage:#7A8B6F;--card:#fff;--line:#E8DDD0}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,&quot;PingFang SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(250,246,240,.95);border-bottom:1px solid var(--line);z-index:5}
+.nav{display:flex;align-items:center;gap:28px;height:64px}.logo{font-weight:800;font-size:20px;display:flex;gap:8px;align-items:center}
+.nav nav{display:flex;gap:22px;margin-left:auto}.btn{display:inline-block;background:var(--brand);color:#fff;padding:10px 22px;border-radius:999px;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;padding:64px 0 48px;align-items:center}
+h1{font-size:40px;line-height:1.25;margin:0 0 16px}h2{font-size:28px;margin:0 0 24px}
+.sub{font-size:18px;color:#5b4a3a}.stats{display:flex;gap:36px;margin-top:28px}.stats b{font-size:24px;color:var(--brand);display:block}
+.art{background:linear-gradient(150deg,#E9C9A8,#C05621);border-radius:24px;min-height:340px;display:grid;place-items:center;color:#fff}
+section{padding:48px 0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card .price{font-size:24px;font-weight:800;color:var(--brand)} .tag{display:inline-block;background:#F3E4D3;color:var(--brand);border-radius:999px;padding:2px 12px;font-size:14px}
+.works{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.work{height:130px;border-radius:14px;display:grid;place-items:end start;padding:12px;color:#fff;font-weight:700}
+.plan.hot{border:2px solid var(--brand);position:relative}.plan ul{padding-left:20px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:12px}
+form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-weight:700;margin-bottom:6px}input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:16px}
+.err{color:#B3261E;font-size:14px;min-height:20px}.ok{grid-column:1/-1;background:#EEF3EA;border-radius:12px;padding:16px;display:none}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#7a6a5a}
+.mobile-cta{display:none}
+@media(max-width:768px){
+ body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+ .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;gap:12px;align-items:center;justify-content:space-between;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(250,246,240,.97);border-top:1px solid var(--line);box-shadow:0 -4px 16px rgba(45,32,24,.08)}
+ .mobile-cta .price-note{font-size:14px;line-height:1.35}.mobile-cta .price-note b{color:var(--brand);font-size:18px}
+ .mobile-cta .btn{flex:0 0 auto}
+ body.kb-open .mobile-cta{transform:translateY(110%);pointer-events:none}
+ .mobile-cta{transition:transform .2s ease}
+}
+@media(max-width:768px){.hero,.grid3,form{grid-template-columns:1fr}.works{grid-template-columns:repeat(2,1fr)}.nav nav{display:none}h1{font-size:32px}}
+&lt;/style&gt;&lt;/head&gt;&lt;body&gt;
+&lt;header&gt;&lt;div class=&quot;wrap nav&quot;&gt;&lt;a class=&quot;logo&quot; href=&quot;#&quot;&gt;&lt;svg width=&quot;28&quot; height=&quot;28&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;9&quot; fill=&quot;none&quot; stroke=&quot;#C05621&quot; stroke-width=&quot;2&quot;/&gt;&lt;circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;4&quot; fill=&quot;#C05621&quot;/&gt;&lt;/svg&gt;栖木手作&lt;/a&gt;
+&lt;nav aria-label=&quot;主导航&quot;&gt;&lt;a href=&quot;#courses&quot;&gt;课程&lt;/a&gt;&lt;a href=&quot;#works&quot;&gt;作品&lt;/a&gt;&lt;a href=&quot;#pricing&quot;&gt;价格&lt;/a&gt;&lt;a href=&quot;#faq&quot;&gt;常见问题&lt;/a&gt;&lt;/nav&gt;
+&lt;a class=&quot;btn&quot; href=&quot;#book&quot;&gt;预约试听&lt;/a&gt;&lt;/div&gt;&lt;/header&gt;
+&lt;main class=&quot;wrap&quot;&gt;
+&lt;div class=&quot;hero&quot;&gt;&lt;div&gt;&lt;span class=&quot;tag&quot;&gt;周末课程 · 小班教学&lt;/span&gt;
+&lt;h1&gt;周末 2 小时，做出一件成品带回家&lt;/h1&gt;
+&lt;p class=&quot;sub&quot;&gt;陶艺、木作、皮具三类课程，零基础可学。材料工具全包，老师全程陪练，做完直接带走。&lt;/p&gt;
+&lt;p&gt;&lt;a class=&quot;btn&quot; href=&quot;#book&quot;&gt;预约免费试听&lt;/a&gt; &lt;a class=&quot;btn ghost&quot; href=&quot;#courses&quot;&gt;看看课程&lt;/a&gt;&lt;/p&gt;
+&lt;div class=&quot;stats&quot;&gt;&lt;div&gt;&lt;b&gt;2 小时&lt;/b&gt;单次时长&lt;/div&gt;&lt;div&gt;&lt;b&gt;6 人&lt;/b&gt;每班上限&lt;/div&gt;&lt;div&gt;&lt;b&gt;3 类&lt;/b&gt;手作课程&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div class=&quot;art&quot; role=&quot;img&quot; aria-label=&quot;陶艺拉坯抽象图形&quot;&gt;&lt;svg width=&quot;220&quot; height=&quot;220&quot; viewBox=&quot;0 0 200 200&quot;&gt;&lt;ellipse cx=&quot;100&quot; cy=&quot;160&quot; rx=&quot;70&quot; ry=&quot;14&quot; fill=&quot;rgba(255,255,255,.35)&quot;/&gt;&lt;path d=&quot;M55 160 C50 105 70 80 100 80 C130 80 150 105 145 160 Z&quot; fill=&quot;#FAF6F0&quot;/&gt;&lt;ellipse cx=&quot;100&quot; cy=&quot;80&quot; rx=&quot;34&quot; ry=&quot;9&quot; fill=&quot;#E9C9A8&quot;/&gt;&lt;/svg&gt;&lt;/div&gt;&lt;/div&gt;
+
+&lt;section id=&quot;courses&quot;&gt;&lt;h2&gt;三类课程，挑一件想做的&lt;/h2&gt;&lt;div class=&quot;grid3&quot;&gt;
+&lt;article class=&quot;card&quot;&gt;&lt;span class=&quot;tag&quot;&gt;陶艺&lt;/span&gt;&lt;h3&gt;拉坯入门 · 做一只杯子&lt;/h3&gt;&lt;p&gt;时长 2 小时 · 每班 6 人 · 适合零基础&lt;/p&gt;&lt;p class=&quot;price&quot;&gt;¥198 &lt;small&gt;/ 次&lt;/small&gt;&lt;/p&gt;&lt;/article&gt;
+&lt;article class=&quot;card&quot;&gt;&lt;span class=&quot;tag&quot;&gt;木作&lt;/span&gt;&lt;h3&gt;榫卯小凳 · 亲手拼装&lt;/h3&gt;&lt;p&gt;时长 2.5 小时 · 每班 6 人 · 适合喜欢动手&lt;/p&gt;&lt;p class=&quot;price&quot;&gt;¥258 &lt;small&gt;/ 次&lt;/small&gt;&lt;/p&gt;&lt;/article&gt;
+&lt;article class=&quot;card&quot;&gt;&lt;span class=&quot;tag&quot;&gt;皮具&lt;/span&gt;&lt;h3&gt;植鞣卡包 · 缝线打磨&lt;/h3&gt;&lt;p&gt;时长 2 小时 · 每班 8 人 · 适合送礼&lt;/p&gt;&lt;p class=&quot;price&quot;&gt;¥228 &lt;small&gt;/ 次&lt;/small&gt;&lt;/p&gt;&lt;/article&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;section id=&quot;works&quot;&gt;&lt;h2&gt;学员作品&lt;/h2&gt;&lt;div class=&quot;works&quot;&gt;
+&lt;div class=&quot;work&quot; style=&quot;background:#C05621&quot;&gt;陶杯&lt;/div&gt;&lt;div class=&quot;work&quot; style=&quot;background:#7A8B6F&quot;&gt;木凳&lt;/div&gt;
+&lt;div class=&quot;work&quot; style=&quot;background:#8A5A33&quot;&gt;卡包&lt;/div&gt;&lt;div class=&quot;work&quot; style=&quot;background:#A9714B&quot;&gt;花瓶&lt;/div&gt;&lt;/div&gt;
+&lt;p&gt;「第一次拉坯就做出了能用的杯子，老师改得很耐心。」——示例评价 · 学员小林&lt;/p&gt;
+&lt;p&gt;「卡包缝线比想象中难，但成品送人很有面子。」——示例评价 · 学员阿哲&lt;/p&gt;&lt;/section&gt;
+
+&lt;section id=&quot;pricing&quot;&gt;&lt;h2&gt;价格套餐&lt;/h2&gt;&lt;div class=&quot;grid3&quot;&gt;
+&lt;article class=&quot;card plan&quot;&gt;&lt;h3&gt;单次体验&lt;/h3&gt;&lt;p class=&quot;price&quot;&gt;¥198 起&lt;/p&gt;&lt;ul&gt;&lt;li&gt;任选一类课程&lt;/li&gt;&lt;li&gt;材料工具全包&lt;/li&gt;&lt;li&gt;成品带走&lt;/li&gt;&lt;/ul&gt;&lt;/article&gt;
+&lt;article class=&quot;card plan hot&quot;&gt;&lt;span class=&quot;tag&quot;&gt;最受欢迎&lt;/span&gt;&lt;h3&gt;四次进阶&lt;/h3&gt;&lt;p class=&quot;price&quot;&gt;¥698&lt;/p&gt;&lt;ul&gt;&lt;li&gt;四次课程任意组合&lt;/li&gt;&lt;li&gt;专属储物格&lt;/li&gt;&lt;li&gt;结业作品展位&lt;/li&gt;&lt;/ul&gt;&lt;/article&gt;
+&lt;article class=&quot;card plan&quot;&gt;&lt;h3&gt;双人同行&lt;/h3&gt;&lt;p class=&quot;price&quot;&gt;¥358&lt;/p&gt;&lt;ul&gt;&lt;li&gt;两人同上一节课&lt;/li&gt;&lt;li&gt;各做一件成品&lt;/li&gt;&lt;li&gt;合影留念&lt;/li&gt;&lt;/ul&gt;&lt;/article&gt;
+&lt;/div&gt;&lt;/section&gt;
+
+&lt;section id=&quot;faq&quot;&gt;&lt;h2&gt;常见问题&lt;/h2&gt;
+&lt;details&gt;&lt;summary&gt;零基础能跟上吗？&lt;/summary&gt;&lt;p&gt;可以。每班最多 6-8 人，老师会逐个指导关键步骤。&lt;/p&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;做坏了怎么办？&lt;/summary&gt;&lt;p&gt;陶艺可重拉一次，木作皮具提供备用材料，尽量保证带走成品。&lt;/p&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;需要自带工具吗？&lt;/summary&gt;&lt;p&gt;不用，材料与工具全部包含，穿耐脏衣服即可。&lt;/p&gt;&lt;/details&gt;
+&lt;details&gt;&lt;summary&gt;可以改期吗？&lt;/summary&gt;&lt;p&gt;开课前 24 小时可免费改期一次。&lt;/p&gt;&lt;/details&gt;&lt;/section&gt;
+
+&lt;section id=&quot;book&quot;&gt;&lt;h2&gt;预约试听&lt;/h2&gt;
+&lt;form id=&quot;bookForm&quot; novalidate&gt;
+&lt;div&gt;&lt;label for=&quot;name&quot;&gt;姓名&lt;/label&gt;&lt;input id=&quot;name&quot; name=&quot;name&quot; autocomplete=&quot;name&quot;&gt;&lt;div class=&quot;err&quot; id=&quot;e-name&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;label for=&quot;phone&quot;&gt;手机号&lt;/label&gt;&lt;input id=&quot;phone&quot; name=&quot;phone&quot; inputmode=&quot;tel&quot; autocomplete=&quot;tel&quot;&gt;&lt;div class=&quot;err&quot; id=&quot;e-phone&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;label for=&quot;course&quot;&gt;课程&lt;/label&gt;&lt;select id=&quot;course&quot; name=&quot;course&quot;&gt;&lt;option value=&quot;&quot;&gt;请选择课程&lt;/option&gt;&lt;option&gt;陶艺拉坯&lt;/option&gt;&lt;option&gt;木作小凳&lt;/option&gt;&lt;option&gt;皮具卡包&lt;/option&gt;&lt;/select&gt;&lt;div class=&quot;err&quot; id=&quot;e-course&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;label for=&quot;date&quot;&gt;期望日期&lt;/label&gt;&lt;input id=&quot;date&quot; name=&quot;date&quot; type=&quot;date&quot;&gt;&lt;div class=&quot;err&quot; id=&quot;e-date&quot;&gt;&lt;/div&gt;&lt;/div&gt;
+&lt;div class=&quot;ok&quot; id=&quot;ok&quot; role=&quot;status&quot;&gt;&lt;/div&gt;
+&lt;div&gt;&lt;button class=&quot;btn&quot; type=&quot;submit&quot;&gt;提交预约&lt;/button&gt;&lt;/div&gt;
+&lt;/form&gt;&lt;/section&gt;
+&lt;/main&gt;
+&lt;div class=&quot;mobile-cta&quot; aria-label=&quot;移动端预约入口&quot;&gt;&lt;span class=&quot;price-note&quot;&gt;&lt;b&gt;¥198 起&lt;/b&gt;&lt;br&gt;周末小班 · 材料全包&lt;/span&gt;&lt;a class=&quot;btn&quot; href=&quot;#book&quot;&gt;预约试听&lt;/a&gt;&lt;/div&gt;
+&lt;footer&gt;&lt;div class=&quot;wrap&quot;&gt;栖木手作（虚构示例品牌）· 本页为原创模拟委托样包&lt;/div&gt;&lt;/footer&gt;
+&lt;script&gt;
+document.getElementById(&#x27;bookForm&#x27;).addEventListener(&#x27;submit&#x27;,function(e){
+ e.preventDefault();
+ var name=document.getElementById(&#x27;name&#x27;).value.trim(),
+     phone=document.getElementById(&#x27;phone&#x27;).value.trim(),
+     course=document.getElementById(&#x27;course&#x27;).value,
+     date=document.getElementById(&#x27;date&#x27;).value, ok=true;
+ function set(id,msg){document.getElementById(id).textContent=msg; if(msg)ok=false;}
+ set(&#x27;e-name&#x27;, name?&#x27;&#x27;:&#x27;请填写姓名&#x27;);
+ set(&#x27;e-phone&#x27;, /^1[3-9]\d{9}$/.test(phone)?&#x27;&#x27;:&#x27;请填写 11 位手机号&#x27;);
+ set(&#x27;e-course&#x27;, course?&#x27;&#x27;:&#x27;请选择课程&#x27;);
+ set(&#x27;e-date&#x27;, date?&#x27;&#x27;:&#x27;请选择日期&#x27;);
+ var box=document.getElementById(&#x27;ok&#x27;);
+ if(ok){box.style.display=&#x27;block&#x27;;box.textContent=&#x27;预约已收到：&#x27;+name+&#x27;，&#x27;+course+&#x27;，&#x27;+date+&#x27;。我们会电话确认（示例流程，未真实提交）。&#x27;;}
+ else{box.style.display=&#x27;none&#x27;;}
+});
+&lt;/script&gt;&lt;script&gt;
+// 键盘弹出时隐藏吸底 CTA，避免遮挡输入：表单控件 focus 时加 kb-open，blur 后移除
+(function(){var form=document.getElementById(&#x27;bookForm&#x27;);if(!form)return;
+form.addEventListener(&#x27;focusin&#x27;,function(e){if(/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))document.body.classList.add(&#x27;kb-open&#x27;);});
+form.addEventListener(&#x27;focusout&#x27;,function(){setTimeout(function(){if(!form.contains(document.activeElement))document.body.classList.remove(&#x27;kb-open&#x27;);},80);});
+})();
+&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;
+</pre></details></section>
+<section><h2>2. 落地页原创低保真线框图（输入素材，非客户旧页）</h2><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1080" role="img" aria-label="栖木手作落地页原创低保真线框图">
+<rect width="800" height="1080" fill="#fff"/>
+<text x="20" y="1068" font-size="16" fill="#666">原创低保真线框图（本样包原创输入素材，非客户真实旧页面）· 与最终页面逐区对应</text>
+<rect x="20" y="20" width="760" height="44" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/><text x="34" y="50" font-size="19" fill="#444">顶栏：品牌+导航+预约按钮</text><rect x="20" y="84" width="430" height="180" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/><text x="34" y="114" font-size="19" fill="#444">首屏左：标题/副题/双CTA/三项数据</text><rect x="470" y="84" width="310" height="180" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/><text x="484" y="114" font-size="19" fill="#444">首屏右：陶艺图形卡</text><rect x="20" y="284" width="760" height="120" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/><text x="34" y="314" font-size="19" fill="#444">课程区：三卡 陶艺/木作/皮具</text><rect x="20" y="424" width="760" height="110" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/><text x="34" y="454" font-size="19" fill="#444">作品区：四格色块+示例评价</text><rect x="20" y="554" width="760" height="120" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/><text x="34" y="584" font-size="19" fill="#444">价格区：三档套餐（中档高亮）</text><rect x="20" y="694" width="760" height="110" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/><text x="34" y="724" font-size="19" fill="#444">FAQ：四条折叠</text><rect x="20" y="824" width="760" height="150" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/><text x="34" y="854" font-size="19" fill="#444">预约表单：姓名/手机/课程/日期+校验</text><rect x="20" y="994" width="760" height="44" fill="none" stroke="#888" stroke-width="2" stroke-dasharray="6 4"/><text x="34" y="1024" font-size="19" fill="#444">页脚 + 移动端吸底CTA（≤768px）</text></svg>
+</section>
+<section><h2>3. 图标系统样包：12 图标浅/深统一网格预览（24 网格参考线）</h2>
+<h1>12 图标统一网格预览（24 网格参考线，图标 72px 显示=3 倍）</h1><h2>浅色</h2><div style="background:#ffffff;padding:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px"><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#ddd 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ddd 1px,transparent 1px) 0 0/24px 24px,#ffffff;border:1px solid #ddd;color:#222"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></div></div><figcaption style="font-size:12px;color:#222">plus · 简单</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#ddd 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ddd 1px,transparent 1px) 0 0/24px 24px,#ffffff;border:1px solid #ddd;color:#222"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg></span></div></div><figcaption style="font-size:12px;color:#222">check · 简单</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#ddd 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ddd 1px,transparent 1px) 0 0/24px 24px,#ffffff;border:1px solid #ddd;color:#222"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M15.5 15.5 20 20"/></svg></span></div></div><figcaption style="font-size:12px;color:#222">search · 简单</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#ddd 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ddd 1px,transparent 1px) 0 0/24px 24px,#ffffff;border:1px solid #ddd;color:#222"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v16H6z"/><path d="M9 9h6M9 13h6"/></svg></span></div></div><figcaption style="font-size:12px;color:#222">order-list · 简单</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#ddd 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ddd 1px,transparent 1px) 0 0/24px 24px,#ffffff;border:1px solid #ddd;color:#222"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg></span></div></div><figcaption style="font-size:12px;color:#222">box · 中等</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#ddd 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ddd 1px,transparent 1px) 0 0/24px 24px,#ffffff;border:1px solid #ddd;color:#222"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h3l2.5 11h9L20 8H7"/><circle cx="9.5" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg></span></div></div><figcaption style="font-size:12px;color:#222">cart · 中等</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#ddd 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ddd 1px,transparent 1px) 0 0/24px 24px,#ffffff;border:1px solid #ddd;color:#222"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8.5" cy="8.5" r="1.6"/></svg></span></div></div><figcaption style="font-size:12px;color:#222">tag · 中等</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#ddd 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ddd 1px,transparent 1px) 0 0/24px 24px,#ffffff;border:1px solid #ddd;color:#222"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16"/><path d="M7 15l4-4 3 2 5-6"/><path d="M15 7h4v4"/></svg></span></div></div><figcaption style="font-size:12px;color:#222">chart-up · 中等</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#ddd 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ddd 1px,transparent 1px) 0 0/24px 24px,#ffffff;border:1px solid #ddd;color:#222"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span></div></div><figcaption style="font-size:12px;color:#222">truck · 复杂</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#ddd 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ddd 1px,transparent 1px) 0 0/24px 24px,#ffffff;border:1px solid #ddd;color:#222"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M8 20v-7h8v7M8 16.5h8M8 13h8"/></svg></span></div></div><figcaption style="font-size:12px;color:#222">warehouse · 复杂</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#ddd 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ddd 1px,transparent 1px) 0 0/24px 24px,#ffffff;border:1px solid #ddd;color:#222"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span></div></div><figcaption style="font-size:12px;color:#222">shield-check · 复杂</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#ddd 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#ddd 1px,transparent 1px) 0 0/24px 24px,#ffffff;border:1px solid #ddd;color:#222"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v14H5z"/><path d="M9 9l6 6M15 9l-6 6"/><path d="M12 3v2M12 19v2"/></svg></span></div></div><figcaption style="font-size:12px;color:#222">refund · 复杂</figcaption></figure></div><h2>深色</h2><div style="background:#1c1c1e;padding:16px;display:grid;grid-template-columns:repeat(4,1fr);gap:16px"><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#444 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#444 1px,transparent 1px) 0 0/24px 24px,#1c1c1e;border:1px solid #444;color:#f5f5f5"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></div></div><figcaption style="font-size:12px;color:#f5f5f5">plus · 简单</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#444 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#444 1px,transparent 1px) 0 0/24px 24px,#1c1c1e;border:1px solid #444;color:#f5f5f5"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg></span></div></div><figcaption style="font-size:12px;color:#f5f5f5">check · 简单</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#444 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#444 1px,transparent 1px) 0 0/24px 24px,#1c1c1e;border:1px solid #444;color:#f5f5f5"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="M15.5 15.5 20 20"/></svg></span></div></div><figcaption style="font-size:12px;color:#f5f5f5">search · 简单</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#444 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#444 1px,transparent 1px) 0 0/24px 24px,#1c1c1e;border:1px solid #444;color:#f5f5f5"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4h12v16H6z"/><path d="M9 9h6M9 13h6"/></svg></span></div></div><figcaption style="font-size:12px;color:#f5f5f5">order-list · 简单</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#444 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#444 1px,transparent 1px) 0 0/24px 24px,#1c1c1e;border:1px solid #444;color:#f5f5f5"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/></svg></span></div></div><figcaption style="font-size:12px;color:#f5f5f5">box · 中等</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#444 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#444 1px,transparent 1px) 0 0/24px 24px,#1c1c1e;border:1px solid #444;color:#f5f5f5"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h3l2.5 11h9L20 8H7"/><circle cx="9.5" cy="19" r="1.6"/><circle cx="17" cy="19" r="1.6"/></svg></span></div></div><figcaption style="font-size:12px;color:#f5f5f5">cart · 中等</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#444 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#444 1px,transparent 1px) 0 0/24px 24px,#1c1c1e;border:1px solid #444;color:#f5f5f5"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7l9 9-7 7-9-9z"/><circle cx="8.5" cy="8.5" r="1.6"/></svg></span></div></div><figcaption style="font-size:12px;color:#f5f5f5">tag · 中等</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#444 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#444 1px,transparent 1px) 0 0/24px 24px,#1c1c1e;border:1px solid #444;color:#f5f5f5"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16"/><path d="M7 15l4-4 3 2 5-6"/><path d="M15 7h4v4"/></svg></span></div></div><figcaption style="font-size:12px;color:#f5f5f5">chart-up · 中等</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#444 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#444 1px,transparent 1px) 0 0/24px 24px,#1c1c1e;border:1px solid #444;color:#f5f5f5"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg></span></div></div><figcaption style="font-size:12px;color:#f5f5f5">truck · 复杂</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#444 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#444 1px,transparent 1px) 0 0/24px 24px,#1c1c1e;border:1px solid #444;color:#f5f5f5"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11"/><path d="M8 20v-7h8v7M8 16.5h8M8 13h8"/></svg></span></div></div><figcaption style="font-size:12px;color:#f5f5f5">warehouse · 复杂</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#444 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#444 1px,transparent 1px) 0 0/24px 24px,#1c1c1e;border:1px solid #444;color:#f5f5f5"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span></div></div><figcaption style="font-size:12px;color:#f5f5f5">shield-check · 复杂</figcaption></figure><figure style="margin:0;text-align:center"><div style="position:relative;width:96px;height:96px;margin:auto;background:linear-gradient(#444 1px,transparent 1px) 0 0/24px 24px,linear-gradient(90deg,#444 1px,transparent 1px) 0 0/24px 24px,#1c1c1e;border:1px solid #444;color:#f5f5f5"><div style="position:absolute;inset:0;display:grid;place-items:center"><span style="width:72px;height:72px;display:block"><svg width=72 height=72 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v14H5z"/><path d="M9 9l6 6M15 9l-6 6"/><path d="M12 3v2M12 19v2"/></svg></span></div></div><figcaption style="font-size:12px;color:#f5f5f5">refund · 复杂</figcaption></figure></div>
+<p>分级：简单 plus/check/search/order-list；中等 box/cart/tag/chart-up；复杂 truck/warehouse/shield-check/refund。统一网格预览见第 3 节，检查结果见第 5、6 节。</p>
+<details><summary>12 个 SVG 源码</summary><details><summary>box.svg</summary><pre>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M4 8l8-4 8 4v8l-8 4-8-4z&quot;/&gt;&lt;path d=&quot;M4 8l8 4 8-4M12 12v8&quot;/&gt;&lt;/svg&gt;
+</pre></details><details><summary>cart.svg</summary><pre>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M3 4h3l2.5 11h9L20 8H7&quot;/&gt;&lt;circle cx=&quot;9.5&quot; cy=&quot;19&quot; r=&quot;1.6&quot;/&gt;&lt;circle cx=&quot;17&quot; cy=&quot;19&quot; r=&quot;1.6&quot;/&gt;&lt;/svg&gt;
+</pre></details><details><summary>chart-up.svg</summary><pre>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M4 4v16h16&quot;/&gt;&lt;path d=&quot;M7 15l4-4 3 2 5-6&quot;/&gt;&lt;path d=&quot;M15 7h4v4&quot;/&gt;&lt;/svg&gt;
+</pre></details><details><summary>check.svg</summary><pre>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M5 13l4 4L19 7&quot;/&gt;&lt;/svg&gt;
+</pre></details><details><summary>order-list.svg</summary><pre>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M6 4h12v16H6z&quot;/&gt;&lt;path d=&quot;M9 9h6M9 13h6&quot;/&gt;&lt;/svg&gt;
+</pre></details><details><summary>plus.svg</summary><pre>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M12 5v14M5 12h14&quot;/&gt;&lt;/svg&gt;
+</pre></details><details><summary>refund.svg</summary><pre>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M5 5h14v14H5z&quot;/&gt;&lt;path d=&quot;M9 9l6 6M15 9l-6 6&quot;/&gt;&lt;path d=&quot;M12 3v2M12 19v2&quot;/&gt;&lt;/svg&gt;
+</pre></details><details><summary>search.svg</summary><pre>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;11&quot; cy=&quot;11&quot; r=&quot;6&quot;/&gt;&lt;path d=&quot;M15.5 15.5 20 20&quot;/&gt;&lt;/svg&gt;
+</pre></details><details><summary>shield-check.svg</summary><pre>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z&quot;/&gt;&lt;path d=&quot;M9 12l2.2 2.2L15.5 10&quot;/&gt;&lt;/svg&gt;
+</pre></details><details><summary>tag.svg</summary><pre>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M4 4h7l9 9-7 7-9-9z&quot;/&gt;&lt;circle cx=&quot;8.5&quot; cy=&quot;8.5&quot; r=&quot;1.6&quot;/&gt;&lt;/svg&gt;
+</pre></details><details><summary>truck.svg</summary><pre>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M3 7h11v9H3zM14 10h4l3 3v3h-7&quot;/&gt;&lt;circle cx=&quot;7&quot; cy=&quot;18&quot; r=&quot;1.8&quot;/&gt;&lt;circle cx=&quot;17&quot; cy=&quot;18&quot; r=&quot;1.8&quot;/&gt;&lt;/svg&gt;
+</pre></details><details><summary>warehouse.svg</summary><pre>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M4 20V9l8-5 8 5v11&quot;/&gt;&lt;path d=&quot;M8 20v-7h8v7M8 16.5h8M8 13h8&quot;/&gt;&lt;/svg&gt;
+</pre></details></details></section>
+<section><h2>4. Rubric 与授权</h2><h3>落地页 Rubric</h3><pre># 验收 Rubric（逐项可判定）
+## 视觉
+- [ ] 顶栏含品牌、4 项导航、预约按钮，滚动时吸顶
+- [ ] 首屏含标题、副题、双 CTA、三项数据、右侧图形卡
+- [ ] 课程三卡齐全，每卡含类别、时长、人数、价格
+- [ ] 价格三档，中间档有「最受欢迎」标记且边框高亮
+- [ ] 配色符合令牌：主色 #C05621、底色 #FAF6F0
+## 功能
+- [ ] 导航锚点跳转到对应区块
+- [ ] FAQ 四条可展开/收起
+- [ ] 表单空提交：四项均出现错误提示
+- [ ] 手机号非 11 位：出现格式错误提示
+- [ ] 表单填对提交：出现含姓名/课程/日期的成功提示
+## 定量
+- [ ] 390px 宽度无横向滚动条；768/1440 布局不重叠
+- [ ] 页面外部请求数 = 0（无 http/https 资源引用）
+- [ ] 控制台报错 = 0；键盘 Tab 焦点可见（须真实浏览器实测记录）
+- [ ] 移动端（≤768px）底部固定预约 CTA 可见，桌面端不显示
+- [ ] 吸底 CTA 不遮挡表单与页脚（body 底部 padding ≥ CTA 高度 + safe-area）
+- [ ] 含 env(safe-area-inset-bottom) 安全区适配
+- [ ] 表单输入 focus（键盘弹出）时吸底 CTA 隐藏，blur 后恢复，不遮输入区
+- [ ] 390/768/1440 截图与表单错误/成功态截图齐全（浏览器实测，已完成，见第 7 节）
+</pre><h3>落地页样包 授权</h3><pre># 来源与授权说明
+- 全部文案、品牌、数据、版式、代码、SVG 图形均为本样包原创制作；无第三方模板、图标库、字体、图片或真实客户资料。
+- 评价为虚构示例并已在页面标注。
+- 授权：本样包作者授权将本包用于 AI 模型训练、评测与改写加工；正式交付单的授权范围以订单约定为准。
+</pre><h3>图标系统 Rubric</h3><pre># 验收 Rubric
+- [ ] 12 个 SVG 文件齐全，命名符合 kebab-case
+- [ ] 每文件 viewBox=0 0 24 24、stroke-width=2、linecap/linejoin=round、currentColor
+- [ ] 脚本检查全部通过（evidence/check.log）
+- [ ] 预览页浅/深色均显示 12 图标，无外部请求
+- [ ] 简单/中等/复杂各 4 个，场景覆盖订单/商品/物流/售后/数据
+- [ ] 无第三方路径描摹，授权说明齐全
+- [ ] 检查脚本 XML 逐项断言通过（check_icons.py + check.log）
+- [ ] 浅/深统一网格预览齐全（03-reference/grid-preview.html，带 24 网格参考线）
+- [ ] 12 图标浅/深统一网格预览齐全（见第 3 节），脚本检查结果见第 5 节
+- [ ] 简单/中等/复杂分级标注齐全
+</pre><h3>图标样包 授权</h3><pre># 来源与授权说明
+12 个图标路径均为本样包原创手写，未使用或描摹任何第三方图标库。授权本包用于 AI 模型训练、评测与改写加工；正式交付单授权以订单约定为准。
+</pre></section>
+<section><h2>5. 检查脚本与真实运行日志</h2><h3>check_icons.py</h3><pre>#!/usr/bin/env python3
+&quot;&quot;&quot;图标规范检查：XML 解析器逐项断言真实约束，不做字符串搜索。
+检查：根节点 svg、viewBox=&quot;0 0 24 24&quot;、stroke-width 数值=2、
+stroke-linecap=round、stroke-linejoin=round、stroke=currentColor、
+fill=none、文件名 kebab-case、重复文件（内容哈希）、空文件。&quot;&quot;&quot;
+import hashlib, re, sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ICON_DIR = Path(__file__).resolve().parent.parent / &quot;03-reference&quot; / &quot;icons&quot;
+
+def check(path):
+    errors = []
+    data = path.read_bytes()
+    if len(data) == 0:
+        return [&quot;空文件&quot;]
+    if not re.fullmatch(r&quot;[a-z0-9]+(-[a-z0-9]+)*\.svg&quot;, path.name):
+        errors.append(f&quot;文件名非 kebab-case: {path.name}&quot;)
+    try:
+        root = ET.fromstring(data)
+    except ET.ParseError as e:
+        return errors + [f&quot;XML 解析失败: {e}&quot;]
+    tag = root.tag.rsplit(&quot;}&quot;, 1)[-1]
+    if tag != &quot;svg&quot;:
+        errors.append(f&quot;根节点不是 svg: {tag}&quot;)
+    if root.get(&quot;viewBox&quot;) != &quot;0 0 24 24&quot;:
+        errors.append(f&#x27;viewBox != &quot;0 0 24 24&quot;: {root.get(&quot;viewBox&quot;)!r}&#x27;)
+    sw = root.get(&quot;stroke-width&quot;)
+    try:
+        if float(sw) != 2.0:
+            errors.append(f&quot;stroke-width 数值 != 2: {sw!r}&quot;)
+    except (TypeError, ValueError):
+        errors.append(f&quot;stroke-width 非数值: {sw!r}&quot;)
+    if root.get(&quot;stroke-linecap&quot;) != &quot;round&quot;:
+        errors.append(f&#x27;stroke-linecap != &quot;round&quot;: {root.get(&quot;stroke-linecap&quot;)!r}&#x27;)
+    if root.get(&quot;stroke-linejoin&quot;) != &quot;round&quot;:
+        errors.append(f&#x27;stroke-linejoin != &quot;round&quot;: {root.get(&quot;stroke-linejoin&quot;)!r}&#x27;)
+    if root.get(&quot;stroke&quot;) != &quot;currentColor&quot;:
+        errors.append(f&#x27;stroke != &quot;currentColor&quot;: {root.get(&quot;stroke&quot;)!r}&#x27;)
+    if root.get(&quot;fill&quot;) != &quot;none&quot;:
+        errors.append(f&#x27;fill != &quot;none&quot;: {root.get(&quot;fill&quot;)!r}&#x27;)
+    if len(list(root)) == 0:
+        errors.append(&quot;无子元素（空图标）&quot;)
+    return errors
+
+def main():
+    files = sorted(ICON_DIR.glob(&quot;*.svg&quot;))
+    print(f&quot;检查目录: {ICON_DIR}，共 {len(files)} 个 SVG&quot;)
+    hashes = {}
+    failed = 0
+    for f in files:
+        errs = check(f)
+        h = hashlib.sha256(f.read_bytes()).hexdigest()
+        if h in hashes:
+            errs.append(f&quot;与 {hashes[h]} 内容重复&quot;)
+        hashes[h] = f.name
+        if errs:
+            failed += 1
+            print(f&quot;{f.name}: FAIL &quot; + &quot;; &quot;.join(errs))
+        else:
+            print(f&quot;{f.name}: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过&quot;)
+    print(f&quot;结果: {len(files)-failed}/{len(files)} PASS&quot; + (&quot;，ALL PASS&quot; if failed == 0 else f&quot;，{failed} 个失败&quot;))
+    return 1 if failed else 0
+
+if __name__ == &quot;__main__&quot;:
+    sys.exit(main())
+</pre><h3>check.log</h3><pre>检查目录: icons/，共 12 个 SVG
+box.svg: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过
+cart.svg: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过
+chart-up.svg: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过
+check.svg: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过
+order-list.svg: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过
+plus.svg: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过
+refund.svg: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过
+search.svg: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过
+shield-check.svg: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过
+tag.svg: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过
+truck.svg: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过
+warehouse.svg: PASS viewBox/stroke-width=2/linecap=round/linejoin=round/currentColor/fill=none/根节点/文件名 全部断言通过
+结果: 12/12 PASS，ALL PASS
+</pre></section>
+<section><h2>6. 图标检查结果</h2><pre># 图标检查结果
+
+- 12 个 SVG 文件齐全，命名符合 kebab-case，简单/中等/复杂各 4 个。
+- 全部图标 viewBox=0 0 24 24、stroke-width=2、linecap/linejoin=round、stroke=currentColor、fill=none。
+- 检查脚本（check_icons.py）以 XML 解析逐项断言上述规范，并检查重复文件与空文件，结果 12/12 通过（见第 5 节运行日志）。
+- 浅色与深色统一网格预览见第 3 节。
+</pre></section>
+<section><h2>7. 落地页三档真实浏览器实测</h2>
+
+<h3>测试记录</h3><pre># 落地页真实浏览器测试记录
+
+- 日期：2026-12-31
+- 浏览器：Chromium 161.0.8219.4（Playwright headless shell）
+
+## 三档视口
+
+| 视口 | 横向滚动 | scrollWidth/innerWidth | 移动端吸底 CTA | body 底部 padding | 截图 |
+|---|---|---|---|---|---|
+| 390×844 | 无 | 390/390 | 显示（display:flex, position:fixed） | 76px | viewport-390-full.png / viewport-390-top.png |
+| 768×1024 | 无 | 768/768 | 显示（断点 ≤768px 含 768 本身，平板档同样吸底） | 76px | viewport-768-full.png / viewport-768-top.png |
+| 1440×900 | 无 | 1440/1440 | 不显示（display:none，符合桌面预期） | 0px | viewport-1440-full.png / viewport-1440-top.png |
+
+元素重叠抽查：三档整页截图人工目检，导航/首屏/课程卡/作品格/价格卡/FAQ/表单无重叠；粘性顶栏滚动时覆盖其下内容边缘属 sticky 常态。390 首屏截图确认底部固定条「¥198 起 / 预约试听」可见且不遮正文。
+
+## 表单三态（390 档）
+
+- 空提交：四项错误齐全「请填写姓名 / 请填写 11 位手机号 / 请选择课程 / 请选择日期」→ form-390-empty.png
+- 错误手机号 12345：保留「请填写 11 位手机号」及课程/日期错误 → form-390-badphone.png
+- 正确提交（测试用户 / 13800138000 / 陶艺拉坯 / 2027-01-03）：绿色成功态「预约已收到：测试用户，陶艺拉坯，2027-01-03。我们会电话确认（示例流程，未真实提交）。」→ form-390-success.png。成功截图中吸底 CTA 不可见，系表单 focus 时 kb-open 键盘避让隐藏，属设计行为。
+
+## 控制台
+
+三档全程收集 console error/warning 与 pageerror：**0 条**。
+
+## 键盘 Tab 焦点（390 档，连按 12 次）
+
+顺序：预约试听（吸底 CTA）→ 栖木手作 → 预约试听（导航）→ 预约免费试听 → 看看课程 → FAQ 四条 summary → 姓名输入 → 手机号输入。焦点 outline 均为 solid 3px 可见（BODY 一次为程序 focus 起点，非页面问题）。
+
+
+</pre>
+<h3>截图（9 张）</h3>
+<figure style="margin:18px 0;text-align:center"><img src="screenshots/viewport-390-top.png" alt="390×844 手机视口 · 首屏（底部吸底 CTA「¥198 起 / 预约试听」可见）" loading="lazy" style="max-width:min(100%,720px);height:auto;border:1px solid #ccc"><figcaption style="font-size:13px;color:#555;margin-top:6px">390×844 手机视口 · 首屏（底部吸底 CTA「¥198 起 / 预约试听」可见）（screenshots/viewport-390-top.png）</figcaption></figure>
+<figure style="margin:18px 0;text-align:center"><img src="screenshots/viewport-390-full.png" alt="390×844 手机视口 · 整页" loading="lazy" style="max-width:min(100%,720px);height:auto;border:1px solid #ccc"><figcaption style="font-size:13px;color:#555;margin-top:6px">390×844 手机视口 · 整页（screenshots/viewport-390-full.png）</figcaption></figure>
+<figure style="margin:18px 0;text-align:center"><img src="screenshots/viewport-768-top.png" alt="768×1024 平板视口 · 首屏（断点 ≤768px，吸底 CTA 显示）" loading="lazy" style="max-width:min(100%,720px);height:auto;border:1px solid #ccc"><figcaption style="font-size:13px;color:#555;margin-top:6px">768×1024 平板视口 · 首屏（断点 ≤768px，吸底 CTA 显示）（screenshots/viewport-768-top.png）</figcaption></figure>
+<figure style="margin:18px 0;text-align:center"><img src="screenshots/viewport-768-full.png" alt="768×1024 平板视口 · 整页" loading="lazy" style="max-width:min(100%,720px);height:auto;border:1px solid #ccc"><figcaption style="font-size:13px;color:#555;margin-top:6px">768×1024 平板视口 · 整页（screenshots/viewport-768-full.png）</figcaption></figure>
+<figure style="margin:18px 0;text-align:center"><img src="screenshots/viewport-1440-top.png" alt="1440×900 桌面视口 · 首屏（吸底 CTA 不显示，符合桌面预期）" loading="lazy" style="max-width:min(100%,720px);height:auto;border:1px solid #ccc"><figcaption style="font-size:13px;color:#555;margin-top:6px">1440×900 桌面视口 · 首屏（吸底 CTA 不显示，符合桌面预期）（screenshots/viewport-1440-top.png）</figcaption></figure>
+<figure style="margin:18px 0;text-align:center"><img src="screenshots/viewport-1440-full.png" alt="1440×900 桌面视口 · 整页" loading="lazy" style="max-width:min(100%,720px);height:auto;border:1px solid #ccc"><figcaption style="font-size:13px;color:#555;margin-top:6px">1440×900 桌面视口 · 整页（screenshots/viewport-1440-full.png）</figcaption></figure>
+<figure style="margin:18px 0;text-align:center"><img src="screenshots/form-390-empty.png" alt="390 档表单状态 · 空提交（四项错误齐全）" loading="lazy" style="max-width:min(100%,720px);height:auto;border:1px solid #ccc"><figcaption style="font-size:13px;color:#555;margin-top:6px">390 档表单状态 · 空提交（四项错误齐全）（screenshots/form-390-empty.png）</figcaption></figure>
+<figure style="margin:18px 0;text-align:center"><img src="screenshots/form-390-badphone.png" alt="390 档表单状态 · 错误手机号 12345" loading="lazy" style="max-width:min(100%,720px);height:auto;border:1px solid #ccc"><figcaption style="font-size:13px;color:#555;margin-top:6px">390 档表单状态 · 错误手机号 12345（screenshots/form-390-badphone.png）</figcaption></figure>
+<figure style="margin:18px 0;text-align:center"><img src="screenshots/form-390-success.png" alt="390 档表单状态 · 正确提交成功态（吸底 CTA 因键盘避让隐藏，属设计行为）" loading="lazy" style="max-width:min(100%,720px);height:auto;border:1px solid #ccc"><figcaption style="font-size:13px;color:#555;margin-top:6px">390 档表单状态 · 正确提交成功态（吸底 CTA 因键盘避让隐藏，属设计行为）（screenshots/form-390-success.png）</figcaption></figure>
+</section>
+<section><h2>附录：需求与素材说明</h2><h3>落地页需求</h3><pre># 原始需求（原创模拟委托，非真实客户）
+
+&gt; 本案例为从业者按真实项目工作方式原创制作的模拟委托，用于验证交付能力。品牌、人物、数据均为虚构，不对应任何真实客户。
+
+## 委托背景
+「栖木手作」是虚构的城市手作课程工作室，开设陶艺、木作、皮具三类周末课程。旧版落地页只有一张海报图和微信号，访客看不懂课程区别、价格与时间，咨询转化低。委托目标：改版为可直接预约试听的落地页。
+
+## 需求演进
+- Round 1：首屏说清「周末 2 小时做出一件成品带回家」，三类课程卡片含时长、人数、价格；主 CTA「预约试听」。
+- Round 2：增加学员作品区与真实感评价（虚构示例并标注）；价格区改为三档套餐，突出中间档；FAQ 折叠。
+- Round 3：预约表单加校验（姓名、手机号格式、课程选择必填），提交后页面内成功提示；移动端单列、CTA 吸底。
+
+## 约束
+单文件 HTML、内嵌 CSS/JS、零外部请求、双击可打开；响应式 1440/768/390 无横向溢出；语义化标签、键盘焦点可见、图片用内联 SVG/CSS 图形替代。
+</pre><h3>落地页版式</h3><pre># 改版目标版式说明（原创参考）
+1. 顶栏：左品牌「栖木手作」+陶轮标，右导航（课程/作品/价格/常见问题）+预约按钮
+2. 首屏：左标题+副题+双 CTA+三项数据，右陶艺抽象图形卡
+3. 课程区：三卡（陶艺/木作/皮具），每卡图形、时长、人数、价格、适合人群
+4. 作品与评价区：四格作品色块+两条示例评价
+5. 价格区：三档套餐，中间档高亮「最受欢迎」
+6. FAQ：四条折叠
+7. 预约区：表单（姓名/手机/课程/日期）+校验+成功提示；页脚
+</pre><h3>图标系统需求</h3><pre># 原始需求（原创模拟委托，非真实客户）
+虚构电商后台需要一套风格统一的图标系统，覆盖订单、商品、库存、售后、数据五组。
+演进：Round1 定规范（24 网格、2px 描边、圆角端点、2px 安全边距、currentColor）；
+Round2 增状态变体规则（默认/悬停变色/禁用 40% 透明，不逐个重绘）；
+Round3 要求浅/深色预览与命名规范（kebab-case 语义名）。
+本样包包含 12 个分层样例（简单/中等/复杂各 4 个），用于展示规范与制作流程。
+</pre><h3>图标规范</h3><pre># 图标规范
+- 画布 24×24，viewBox=&quot;0 0 24 24&quot;，安全边距 2
+- 描边 2，stroke-linecap/join=round，fill=none，stroke=currentColor
+- 命名：kebab-case 语义名，如 order-list、shield-check
+- 状态：悬停改 color，禁用 opacity .4，不另绘文件
+- 可访问性：装饰图标 aria-hidden=true；功能按钮需外层 aria-label
+</pre></section>
+</body></html>
